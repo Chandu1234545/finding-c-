@@ -1,0 +1,10 @@
+{
+  "name": "hashira-polynomial",
+  "version": "1.0.0",
+  "description": "Hashira Placement Assignment - Polynomial Secret Sharing",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {}
+}
